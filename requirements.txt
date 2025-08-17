@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+google-generativeai
+python-dotenv
+PyJWT
+SQLAlchemy
+pymysql
+werkzeug
+pydantic
+python-multipart
+
